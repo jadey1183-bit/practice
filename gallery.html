@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>갤러리</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .wrap {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            margin: 0;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+        }
+
+        .gallery-image {
+            display: grid;
+            aspect-ratio: 1;
+            place-items: center;
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+            text-shadow: 0 1px 3px rgb(0 0 0 / 30%);
+        }
+
+        .gallery-item:nth-child(4n + 1) .gallery-image {
+            background: linear-gradient(135deg, #f6a66b, #d85757);
+        }
+
+        .gallery-item:nth-child(4n + 2) .gallery-image {
+            background: linear-gradient(135deg, #83c5be, #377f87);
+        }
+
+        .gallery-item:nth-child(4n + 3) .gallery-image {
+            background: linear-gradient(135deg, #b8a1d9, #6854a3);
+        }
+
+        .gallery-item:nth-child(4n) .gallery-image {
+            background: linear-gradient(135deg, #f2d479, #d88a45);
+        }
+
+        .gallery-item figcaption {
+            padding: 10px 12px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .wrap {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 360px) {
+            .wrap {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap" aria-label="사진 갤러리">
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="따뜻한 노을 풍경">01</div>
+            <figcaption>노을 풍경</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="푸른 바다">02</div>
+            <figcaption>푸른 바다</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="산과 구름">03</div>
+            <figcaption>산과 구름</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="햇살 가득한 들판">04</div>
+            <figcaption>햇살 가득한 들판</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="꽃이 핀 정원">05</div>
+            <figcaption>꽃이 핀 정원</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="잔잔한 호수">06</div>
+            <figcaption>잔잔한 호수</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="보랏빛 하늘">07</div>
+            <figcaption>보랏빛 하늘</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="가을 산책길">08</div>
+            <figcaption>가을 산책길</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="아침 햇살">09</div>
+            <figcaption>아침 햇살</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="바닷가 산책">10</div>
+            <figcaption>바닷가 산책</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="저녁 노을">11</div>
+            <figcaption>저녁 노을</figcaption>
+        </figure>
+        <figure class="gallery-item">
+            <div class="gallery-image" role="img" aria-label="따뜻한 오후">12</div>
+            <figcaption>따뜻한 오후</figcaption>
+        </figure>
+    </main>
+</body>
+</html>
